@@ -1,1 +1,9 @@
-Welcome to the codecombat wiki!
+| - [[Archmage Home]] -  **Coders!** | - [[Artisan Home]] -  **Builders!**  | - [[Adventurer Home]]  - **Testers!**
+| :---------------: | :---------------: | :---------------: 
+| <a href="https://github.com/iiviigames/codecombat/wiki/Archmage-Home">![Archmage](http://codecombat.com/images/pages/contribute/tile_archmage.png)</a>                     |  <a href="https://github.com/iiviigames/codecombat/wiki/Artisan-Home">![Artisan](http://codecombat.com/images/pages/contribute/tile_artisan.png)                       |  <a href="https://github.com/iiviigames/codecombat/wiki/Adventurer-Home">![Adventurer](http://codecombat.com/images/pages/contribute/tile_adventurer.png)                     
+| **- [[Scribe Home]] -** **Scribblers!** |  **- [[Diplomat Home]] -**  **Translators!** |  **- [[Ambassador Home]] -  Supporters!** |
+|  <a href="https://github.com/iiviigames/codecombat/wiki/Scribe-Home">![Scribe](http://codecombat.com/images/pages/contribute/tile_scribe.png) |  <a href="https://github.com/iiviigames/codecombat/wiki/Diplomat-Home">![Diplomat](http://codecombat.com/images/pages/contribute/tile_diplomat.png) |  <a href="https://github.com/iiviigames/codecombat/wiki/Ambassador-Home">![Ambassador](http://codecombat.com/images/pages/contribute/tile_ambassador.png) |
+
+Hello [**CodeCombat contributors**](http://codecombat.com/contribute)! Welcome to the wiki for CodeCombat. These documents are designed to give you everything you need to know, technical and non-technical, to dive into the project. If you see an opportunity to improve the docs, go ahead!  
+
+If this is your **first time hearing** of CodeCombat, we recommend checking out our website [here](https://codecombat.com).  Our mission statement is available [[here|Mission Statement]].
